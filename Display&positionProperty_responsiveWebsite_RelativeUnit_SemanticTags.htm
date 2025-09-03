@@ -1,0 +1,84 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Display&positionProperty_RelativeUnit_SemanticTags 3.20min level 5</title>
+    <style>
+        *{margin: 0;padding: 0;}
+        .box{height: 100px;
+             width: 100px;
+             margin: 5px;
+             background-color: blue;
+
+             display: block;/*or you can use inline block /none */
+        }
+
+        #box1{ position: static}
+
+        #box2{position:relative;
+        top: 20px; 
+        left:90px;}
+
+        #box3{position: fixed;
+        top: 20px; 
+        /*left:90px;*/
+        right: 20px;
+   /* z-index: 2;*/}
+
+        #box4{ position: absolute;
+        top: 200px;
+        left:200px;
+    /*z-index: 1;*/}
+
+        
+        #first{height: 200px;width:200px ;background-color: aqua;font-size:25px ;}
+        #second{height: 30%;width: 50%;background-color: blueviolet ;}
+
+        #fir{height: 200px;width:200px ;background-color: rgb(0, 255, 4);font-size:25px ;}
+        #sec{height: 50%;width: 70%;background-color: rgb(226, 43, 92);font-size: 2em ;}
+    
+        #st{height: 200px;width:200px ;background-color: rgb(17, 0, 255);font-size:25px ;}
+        #nd{height: 50%;width: 70%;background-color: rgb(209, 130, 151);font-size: 2rem ;}
+        
+        #RelativeUnit{height: 50vh;width:90vw ;background-color: rgb(246, 255, 0);}
+        
+    </style>
+</head>
+<body>
+    <div id="box1" class="box">static</div>
+    <div id="box2"class="box">Relative</div>
+    <div id="box3"class="box">Fixed</div>
+    <div id="box4"class="box">Absolute</div>
+
+
+    <div id="first">
+        first
+        <div id="second">
+            2nd        </div>
+    </div>
+
+
+    
+    <div id="fir">
+        first
+        <div id="sec">
+            2nd
+        </div>
+    </div>
+
+    
+    <div id="st">
+        first
+        <div id="nd">
+            2nd
+        </div>
+    </div>
+
+     <div id="RelativeUnit">
+       RelativeUnit vw_vh
+        </div>
+    </div>
+
+</body>
+</html>

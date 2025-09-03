@@ -1,0 +1,10 @@
+ h1{
+        color: hsl(24, 84%, 52%);
+    }
+    p{
+        color: rgb(128, 0, 255);
+    }
+    
+#heading{
+    color: rgb(245, 7, 146);
+}
